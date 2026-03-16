@@ -1,14 +1,23 @@
 {
-  "name": "eip7702-demo",
+  "name": "viem-pk",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "EIP-7702 transaction toolkit built on top of viem",
+  "main": "eip7702_transaction.mjs",
+  "type": "module",
   "scripts": {
+    "start": "node eip7702_transaction.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "viem",
+    "eip7702",
+    "ethereum",
+    "account-abstraction",
+    "web3",
+    "blockchain"
+  ],
+  "author": "imranarshad",
+  "license": "MIT",
   "dependencies": {
     "viem": "^2.47.4"
   }
